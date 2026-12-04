@@ -1,4 +1,4 @@
-### Acrylic Front Panel
+# Acrylic Front Panel
 
 <p align="center"><img src="/_images/previewFrontPanel.webp" width="480"></p>
 
