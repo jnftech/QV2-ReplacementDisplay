@@ -23,7 +23,7 @@ The below is an example of the parameters used when using LCSC's instant quote. 
 - Printing Method: Back Printing
 - Shading Effect: Black Underlayer
 - Rear Adhesive: No
-- Comments: Reiterate the above specifics about Yellow being transparent.
+- Comments: Reiterate the above specifics about what colors mean what (Red cut outline, Yellow 100% transparent).
 
 <p align="center"><img src="/_images/specificsLCSC-FrontPanel.png" width="720"></p>
 
